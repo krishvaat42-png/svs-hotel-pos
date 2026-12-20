@@ -5,4 +5,4 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "svs-hotel-db"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "57f31e9e-a477-4d5b-9101-508424441b4b"

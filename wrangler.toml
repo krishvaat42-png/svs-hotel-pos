@@ -1,0 +1,8 @@
+name = "svs-hotel-pos"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "svs-hotel-db"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"

@@ -1,0 +1,12 @@
+name = "svs-hotel-pos"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "svs-hotel-db"
+database_id = "57f31e9e-a477-4d5b-9101-508424441b4b"
